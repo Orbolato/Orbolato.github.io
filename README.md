@@ -1,6 +1,6 @@
 # Lucas Orbolato Carvalho
 
-Civil-Aeronautical Engineer and researcher at the Aeronautics Institute of Technology (ITA), Brazil, working on air traffic flow and capacity management, reinforcement learning under uncertainty, runway operations, Urban Air Mobility, and probabilistic aviation analytics.
+Civil-Aeronautical Engineer, PhD in Aeronautical Infrastructure Engineering from the Aeronautics Institute of Technology (ITA), Brazil (2026), and air transport researcher working on air traffic flow and capacity management, reinforcement learning under uncertainty, runway operations, Urban Air Mobility, and probabilistic aviation analytics.
 
 ## Research areas
 
@@ -22,6 +22,10 @@ Civil-Aeronautical Engineer and researcher at the Aeronautics Institute of Techn
 - **Stochastic Strategic Demand-Capacity Balancing Using Model-Free Reinforcement Learning** — 45th Digital Avionics Systems Conference (DASC), 2026.
 
 - **Planning vertiport infrastructure from existing helipad sites: A multi-scale case study in São Paulo State** — *Case Studies on Transport Policy*, 2026, article 102000. DOI: https://doi.org/10.1016/j.cstp.2026.102000. [Paper page](https://orbolato.github.io/publications/helipad-based-vertiport-planning/) · [Research repository](https://github.com/Orbolato/Helipad-Based-Vertiport-Planning).
+
+## Doctoral thesis
+
+**A reinforcement learning approach for air traffic flow and capacity management under uncertainty.** PhD thesis, Aeronautics Institute of Technology (ITA), 2026.
 
 ## Open-source software
 

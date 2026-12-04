@@ -19,7 +19,7 @@ Civil-Aeronautical Engineer, PhD in Aeronautical Infrastructure Engineering from
 - **Data-driven framework for urban air mobility planning: Integrating socioeconomic and operational factors for optimal network design in São Paulo, Brazil** — *Case Studies on Transport Policy* (2026). DOI: https://doi.org/10.1016/j.cstp.2026.101848
 - **From avoided emissions to potential credits: A simulation-based case study of helicopter-to-eVTOL substitution in São Paulo** — *Case Studies on Transport Policy* (2026). DOI: https://doi.org/10.1016/j.cstp.2026.101884
 - **Exposure-adjusted monitoring of flight cancellations for service-reliability governance: A Brazilian case study with a cross-country replication** — *Case Studies on Transport Policy* (2026). DOI: https://doi.org/10.1016/j.cstp.2026.102001
-- **Stochastic Strategic Demand-Capacity Balancing Using Model-Free Reinforcement Learning** — 45th Digital Avionics Systems Conference (DASC), 2026.
+- **Stochastic Strategic Demand-Capacity Balancing Using Model-Free Reinforcement Learning** — 45th Digital Avionics Systems Conference (DASC), 2026. DOI: https://doi.org/10.1109/dasc70579.2026.11788058
 
 - **Planning vertiport infrastructure from existing helipad sites: A multi-scale case study in São Paulo State** — *Case Studies on Transport Policy*, 2026, article 102000. DOI: https://doi.org/10.1016/j.cstp.2026.102000. [Paper page](https://orbolato.github.io/publications/helipad-based-vertiport-planning/) · [Research repository](https://github.com/Orbolato/Helipad-Based-Vertiport-Planning).
 
@@ -35,6 +35,6 @@ Civil-Aeronautical Engineer, PhD in Aeronautical Infrastructure Engineering from
 
 - Academic website: https://orbolato.github.io/
 - ResearchGate: https://www.researchgate.net/profile/Lucas-Carvalho-62
-- DASC 2026 project page: https://orbolato.github.io/dasc2026-paper-276/
+- DASC 2026 project page: https://orbolato.github.io/Strategic-DCB-RL/
 
 The website repository is optimized for scholarly and general web discoverability, with explicit publication metadata, DOI links, crawler access, and a sitemap.

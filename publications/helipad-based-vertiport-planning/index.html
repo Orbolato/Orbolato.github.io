@@ -21,63 +21,49 @@
 <meta name="twitter:title" content="Planning vertiport infrastructure from existing helipad sites">
 <meta name="twitter:description" content="Research on multi-scale vertiport planning in São Paulo, including exact optimization, stochastic search, and sensitivity analysis.">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Planning vertiport infrastructure from existing helipad sites: A multi-scale case study in São Paulo State","inLanguage":"en","dateCreated":"2026","url":"https://orbolato.github.io/publications/helipad-based-vertiport-planning/","author":[{"@type":"Person","name":"Rodrigo Mollo Furlan","sameAs":"https://orcid.org/0009-0009-8627-462X"},{"@type":"Person","name":"Lucas Orbolato Carvalho","url":"https://orbolato.github.io/","sameAs":"https://orcid.org/0000-0002-8402-5832"},{"@type":"Person","name":"Marcelo Xavier Guterres","sameAs":"https://orcid.org/0000-0002-7414-3157"},{"@type":"Person","name":"Anderson Ribeiro Correia","sameAs":"https://orcid.org/0000-0001-9933-864X"}],"isPartOf":{"@type":"Periodical","name":"Case Studies on Transport Policy"},"keywords":["Urban Air Mobility","vertiports","capacitated facility location","São Paulo","variable neighborhood search","geospatial analysis"],"codeRepository":"https://github.com/Orbolato/Helipad-Based-Vertiport-Planning","datePublished":"2026","identifier":"https://doi.org/10.1016/j.cstp.2026.102000","sameAs":"https://doi.org/10.1016/j.cstp.2026.102000","pagination":"102000"}</script>
-<style>
-:root{--blue:#075985;--deep:#064d72;--ink:#172a36;--muted:#5e707b;--line:#d8e6ec;--pale:#eff8fb;--white:#fff}*{box-sizing:border-box}
-body{margin:0;background:#f8fbfc;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6}
-a{color:var(--blue)}.wrap{width:min(1020px,calc(100% - 36px));margin:auto}
-.hero{background:radial-gradient(circle at 86% 15%,#ffffff19,transparent 21rem),linear-gradient(120deg,#064d72,#0b789c);color:white;padding:50px 0 56px}
-.hero a{color:#fff}.crumb{font-size:.9rem;opacity:.92;margin-bottom:22px}.tag{display:inline-block;border:1px solid #ffffff70;padding:5px 12px;border-radius:99px;font-weight:700;font-size:.82rem;background:#ffffff12}
-h1{font-size:clamp(2rem,4.8vw,3.55rem);line-height:1.14;letter-spacing:-.035em;max-width:960px;margin:19px 0 19px}
-.subtitle{font-size:1.07rem;max-width:890px}.authors{font-weight:750;margin-top:22px}.affil{opacity:.85;font-size:.94rem;margin-top:4px}
-.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}.button{display:inline-flex;align-items:center;padding:11px 16px;background:white;border:1px solid white;color:var(--blue)!important;border-radius:10px;font-weight:750;text-decoration:none}.button.ghost{background:transparent;color:white!important;border-color:#ffffff85}
-main{padding:26px 0 54px}.section{background:white;border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,34px);margin:18px 0;box-shadow:0 10px 28px #12394b0b}
-h2{font-size:1.48rem;margin:0 0 12px;color:var(--blue);letter-spacing:-.02em}h3{font-size:1.06rem;margin:14px 0 5px;color:var(--blue)}p{margin:0 0 13px}p:last-child{margin-bottom:0}
+<style>:root{--b:#075985;--i:#14212b;--m:#5f6f7b;--l:#d7e4ea;--s:#eef7fa}*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--i);background:#f8fbfc;line-height:1.6}a{color:var(--b)}.wrap{width:min(900px,calc(100% - 32px));margin:auto}.top{background:linear-gradient(135deg,#064d72,#0a7595);color:#fff;padding:42px 0}.top h1{font-size:clamp(1.8rem,4vw,3rem);line-height:1.12;margin:.35rem 0 1rem}.k{font-size:.8rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.85}.card{background:#fff;border:1px solid var(--l);border-radius:16px;padding:26px;margin:24px 0;box-shadow:0 10px 28px rgba(10,52,72,.08)}h2{color:var(--b);margin-top:0}.meta,.small{color:var(--m)}.links{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;text-decoration:none;font-weight:750;border:1px solid #b9d5df;background:var(--s);padding:8px 12px;border-radius:9px}.cite{white-space:pre-wrap;background:#f4f7f8;border:1px solid var(--l);border-radius:10px;padding:14px;overflow:auto;font-family:ui-monospace,monospace;font-size:.86rem}footer{padding:5px 0 38px;color:var(--m);font-size:.88rem}
 .metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:22px 0 7px}
-.metric{background:var(--pale);border:1px solid #d1e7ef;border-radius:13px;padding:17px}.metric b{display:block;color:var(--blue);font-size:1.65rem;line-height:1.1;margin-bottom:6px}.metric span{font-size:.87rem;color:#3a5a6a}
-.table-scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:10px 0 15px;font-size:.95rem}th{text-align:left;background:var(--pale);color:#21495b}td,th{padding:12px 13px;border-bottom:1px solid var(--line)}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.note{background:var(--pale);border-left:4px solid var(--blue);padding:16px 18px;border-radius:0 10px 10px 0}
-.bars{max-width:720px}.bar{display:grid;grid-template-columns:205px 1fr 64px;gap:12px;align-items:center;margin:13px 0}.track{background:#e6eff3;height:20px;border-radius:6px;overflow:hidden}.fill{height:100%;background:var(--blue);border-radius:6px}.fill.gray{background:#9aadb9}.bar strong{text-align:right;font-variant-numeric:tabular-nums}
-.small{font-size:.88rem;color:var(--muted)}footer{color:var(--muted);padding:5px 0 35px;font-size:.9rem}
-@media(max-width:750px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:1fr}.bar{grid-template-columns:1fr}.bar strong{text-align:left}.hero{padding:34px 0 42px}}
-@media(max-width:430px){.metrics{grid-template-columns:1fr}.button{width:100%;justify-content:center}}
-</style>
+.metric{background:var(--s);border:1px solid #d1e7ef;border-radius:13px;padding:17px}.metric b{display:block;color:var(--b);font-size:1.65rem;line-height:1.1;margin-bottom:6px}.metric span{font-size:.87rem;color:#3a5a6a}
+.table-scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:10px 0 15px;font-size:.95rem}th{text-align:left;background:var(--s);color:#21495b}td,th{padding:12px 13px;border-bottom:1px solid var(--l)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.note{background:var(--s);border-left:4px solid var(--b);padding:16px 18px;border-radius:0 10px 10px 0}
+.bars{max-width:720px}.bar{display:grid;grid-template-columns:205px 1fr 64px;gap:12px;align-items:center;margin:13px 0}.track{background:#e6eff3;height:20px;border-radius:6px;overflow:hidden}.fill{height:100%;background:var(--b);border-radius:6px}.fill.gray{background:#9aadb9}.bar strong{text-align:right;font-variant-numeric:tabular-nums}
+
+@media(max-width:750px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:1fr}.bar{grid-template-columns:1fr}.bar strong{text-align:left}}@media(max-width:430px){.metrics{grid-template-columns:1fr}.card{padding:18px}}</style>
 </head>
 <body>
-<header class="hero"><div class="wrap">
-<div class="crumb"><a href="/">Research homepage</a> / <a href="/publications/">Publications</a> / Vertiport infrastructure planning</div>
-<span class="tag">Published research article · Case Studies on Transport Policy · 2026 · Article 102000</span>
-<h1>Planning vertiport infrastructure from existing helipad sites: A multi-scale case study in São Paulo State</h1>
-<div class="subtitle">Can an existing helipad inventory support strategic planning of urban air mobility ground infrastructure across different geographic scales?</div>
-<div class="authors">Rodrigo Mollo Furlan · Lucas Orbolato Carvalho · Marcelo Xavier Guterres · Anderson Ribeiro Correia</div>
-<div class="affil">Aeronautics Institute of Technology (ITA), São José dos Campos, Brazil</div>
-<div class="links"><a class="button" href="https://doi.org/10.1016/j.cstp.2026.102000" target="_blank" rel="noopener noreferrer">Publisher / DOI</a><a class="button ghost" href="https://github.com/Orbolato/Helipad-Based-Vertiport-Planning">GitHub repository</a><a class="button ghost" href="/">Author homepage</a></div>
-</div></header>
+<header class="top"><div class="wrap"><div class="k">Peer-reviewed article · Case Studies on Transport Policy · 2026</div><h1>Planning vertiport infrastructure from existing helipad sites: A multi-scale case study in São Paulo State</h1><div>Rodrigo Mollo Furlan · Lucas Orbolato Carvalho · Marcelo Xavier Guterres · Anderson Ribeiro Correia</div></div></header>
 <main class="wrap">
-<section class="section"><h2>Study at a glance</h2>
+<section class="card"><h2>Publication</h2><p class="meta"><strong>Case Studies on Transport Policy</strong>, Article 102000 (2026). DOI: 10.1016/j.cstp.2026.102000.</p><div class="links"><a class="btn" href="https://doi.org/10.1016/j.cstp.2026.102000">Publisher / DOI</a><a class="btn" href="https://github.com/Orbolato/Helipad-Based-Vertiport-Planning">GitHub repository</a><a class="btn" href="https://orbolato.github.io/">Author homepage</a></div></section>
+<section class="card"><h2>Study summary</h2>
 <p>A capacitated location model evaluates registered helipads as candidate vertiport sites in São Paulo, Campinas, Guarulhos, and across São Paulo State. The screening jointly considers population-weighted planning demand, candidate site capacities, geometric access restrictions, a minimum candidate-reachable area target, and a soft spacing preference. Exact optimization is used at smaller scales; variable neighborhood search (VNS) and an SMA-inspired binary search/VNS relay support statewide screening.</p>
 <div class="metrics"><div class="metric"><b>609</b><span>Statewide registered candidate sites</span></div><div class="metric"><b>250,827</b><span>Statewide spatial grid cells</span></div><div class="metric"><b>166–169</b><span>Sites in feasible statewide relay runs</span></div><div class="metric"><b>44 / 45</b><span>Feasible demand-intensity scenarios</span></div></div></section>
-<section class="section"><h2>Site requirements by planning context</h2>
+<section class="card"><h2>Site requirements by planning context</h2>
 <div class="table-scroll"><table><thead><tr><th>Context</th><th>Candidate sites</th><th>Optimization result</th><th>Interpretation</th></tr></thead><tbody>
 <tr><td>São Paulo municipality</td><td>185</td><td>4 selected sites</td><td>Proven exact optimum under municipal thresholds</td></tr>
 <tr><td>São Paulo, Campinas, and Guarulhos</td><td>222</td><td>13 selected sites</td><td>Proven exact optimum for pooled three-city constraints</td></tr>
 <tr><td>São Paulo State</td><td>609</td><td>166–169 selected sites</td><td>Five feasible stochastic relay solutions; no exact statewide optimum computed</td></tr>
 </tbody></table></div>
 <p class="small">These scenarios use distinct demand intensities, access radii, coverage floors, and geographic supports. Selected-site counts should not be interpreted as a controlled measure of scale effects.</p></section>
-<section class="section"><h2>Reachable coverage is not statewide coverage</h2>
+<section class="card"><h2>Reachable coverage is not statewide coverage</h2>
 <p>All five statewide relay runs satisfied the target covering roughly 80% of the area geometrically reachable from the entire candidate inventory. However, the selected sites covered only about 14.34% of the total state grid area within the assumed 10-km territorial radius.</p>
 <div class="bars"><div class="bar"><span>Candidate-reachable territory</span><div class="track"><div class="fill" style="width:80%"></div></div><strong>~80%</strong></div>
 <div class="bar"><span>Total state grid area</span><div class="track"><div class="fill gray" style="width:14.34%"></div></div><strong>14.34%</strong></div></div>
 <div class="note">The distinction is central to the policy interpretation: satisfying a candidate-relative coverage target does not imply that most of the state can be reached. Additional sites or different assumptions would be required for broader geographic coverage.</div></section>
-<section class="section"><h2>Sensitivity and practical implications</h2><div class="grid">
+<section class="card"><h2>Sensitivity and practical implications</h2><div class="grid">
 <div><h3>Demand and spatial representation</h3><p>The study varies demand intensity across five seeds and tests concentrated versus dispersed population-weighted demand. Grid subdivision (1 km, 500 m, and 250 m) and boundary-distance diagnostics show that configurations near coverage thresholds can change feasibility under different spatial representations.</p></div>
 <div><h3>Optimization and implementation</h3><p>Exact optimization was practical for the municipal and pooled regional cases. Statewide stochastic search enables computational screening, but a five-seed comparison does not establish uniform superiority of the relay approach over VNS. Helipad registration alone does not establish ownership, site suitability, charging capacity, airspace feasibility, or service readiness.</p></div></div></section>
-<section class="section"><h2>Code, data, and reproducibility</h2>
+<section class="card"><h2>Code, data, and reproducibility</h2>
 <p>The author-provided computational package contains the location model, search algorithms, saved site selections and allocations, derived ANAC/IBGE inputs, spatial sensitivity experiments, and generated tables and figures. The repository documents the exact reproduction scope, dependencies, data provenance, and the boundaries of independent verification.</p>
 <p><a href="https://github.com/Orbolato/Helipad-Based-Vertiport-Planning">View the public research repository</a> · <a href="https://github.com/Orbolato/Helipad-Based-Vertiport-Planning/blob/main/PROVENANCE.md">Read provenance and reproducibility notes</a></p>
 <p class="small">This is an author-provided research artifact and not a formally publisher-hosted supplementary package. The journal version of record is available at <a href="https://doi.org/10.1016/j.cstp.2026.102000">DOI 10.1016/j.cstp.2026.102000</a>. No publisher proof is redistributed here.</p></section>
-<section class="section"><h2>Suggested citation</h2>
-<p>Furlan, R. M., Carvalho, L. O., Guterres, M. X., and Correia, A. R. (2026). <em>Planning vertiport infrastructure from existing helipad sites: A multi-scale case study in São Paulo State</em>. <em>Case Studies on Transport Policy</em>, Article 102000. <a href="https://doi.org/10.1016/j.cstp.2026.102000">https://doi.org/10.1016/j.cstp.2026.102000</a>.</p>
-<p class="small">The volume and exact publication date will be added when independently confirmed. <a href="https://github.com/Orbolato/Helipad-Based-Vertiport-Planning/blob/main/CITATION.cff">Download citation metadata (CITATION.cff)</a>.</p></section>
+<section class="card"><h2>BibTeX</h2><div class="cite">@article{Furlan2026VertiportPlanning,
+  author  = {Furlan, Rodrigo Mollo and Carvalho, Lucas Orbolato and Guterres, Marcelo Xavier and Correia, Anderson Ribeiro},
+  title   = {Planning vertiport infrastructure from existing helipad sites: A multi-scale case study in São Paulo State},
+  journal = {Case Studies on Transport Policy},
+  pages   = {102000},
+  year    = {2026},
+  doi     = {10.1016/j.cstp.2026.102000}
+}</div><p class="small">Please cite the published journal article through its DOI. <a href="https://github.com/Orbolato/Helipad-Based-Vertiport-Planning/blob/main/CITATION.cff">Download citation metadata (CITATION.cff)</a>.</p></section>
 </main>
-<footer class="wrap"><a href="/">Research homepage</a> · <a href="/publications/">Publications</a> · <a href="https://orcid.org/0000-0002-8402-5832">ORCID</a></footer>
+<footer class="wrap"><a href="https://orbolato.github.io/">← Research & publications</a></footer>
 </body></html>

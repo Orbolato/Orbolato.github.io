@@ -8,15 +8,19 @@
   <meta name="description" content="2026 PhD thesis at ITA on model-free reinforcement learning for air traffic flow and capacity management under uncertainty.">
   <link rel="canonical" href="https://orbolato.github.io/publications/phd-thesis-atfcm-reinforcement-learning/">
   <link rel="me" href="https://orcid.org/0000-0002-8402-5832">
+  <link rel="alternate" type="application/pdf" href="https://orbolato.github.io/publications/phd-thesis-atfcm-reinforcement-learning/phd_thesis_final.pdf">
   <meta name="citation_title" content="A reinforcement learning approach for air traffic flow and capacity management under uncertainty">
   <meta name="citation_author" content="Lucas Orbolato Carvalho">
   <meta name="citation_publication_date" content="2026">
+  <meta name="citation_doi" content="10.13140/RG.2.2.10992.90880">
+  <meta name="citation_pdf_url" content="https://orbolato.github.io/publications/phd-thesis-atfcm-reinforcement-learning/phd_thesis_final.pdf">
   <meta name="citation_dissertation_institution" content="Instituto Tecnológico de Aeronáutica">
   <meta name="DC.Title" content="A reinforcement learning approach for air traffic flow and capacity management under uncertainty">
   <meta name="DC.Creator" content="Lucas Orbolato Carvalho">
   <meta name="DC.Date" content="2026">
   <meta name="DC.Publisher" content="Instituto Tecnológico de Aeronáutica">
   <meta name="DC.Type" content="Text.Thesis">
+  <meta name="DC.Identifier" content="https://doi.org/10.13140/RG.2.2.10992.90880">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -51,7 +55,20 @@
     "strategic deconfliction"
   ],
   "description": "This thesis proposes a model-free reinforcement learning framework for demand-capacity balancing under uncertain demand and weather forecasts. It formulates four air traffic flow and capacity management (ATFCM) problems as Markov decision processes, with simulation-based evaluation of conventional air traffic at São Paulo/Guarulhos International Airport and urban air mobility in the São Paulo Metropolitan Region.",
-  "url": "https://orbolato.github.io/publications/phd-thesis-atfcm-reinforcement-learning/"
+  "url": "https://orbolato.github.io/publications/phd-thesis-atfcm-reinforcement-learning/",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.13140/RG.2.2.10992.90880"
+  },
+  "sameAs": "https://doi.org/10.13140/RG.2.2.10992.90880",
+  "associatedMedia": {
+    "@type": "MediaObject",
+    "name": "Final PhD thesis (PDF)",
+    "contentUrl": "https://orbolato.github.io/publications/phd-thesis-atfcm-reinforcement-learning/phd_thesis_final.pdf",
+    "encodingFormat": "application/pdf",
+    "contentSize": "10855028 bytes"
+  }
 }
   </script>
   <style>
@@ -86,19 +103,12 @@
     <h2>Thesis</h2>
     <p class="meta"><strong>Doctor of Science in Aeronautical Infrastructure Engineering</strong>, field of Air Transport and Airports, Instituto Tecnológico de Aeronáutica (ITA), São José dos Campos, Brazil. Defended December 1, 2026.</p>
     <div class="links">
-      <span id="pdf-link" hidden><a class="button" href="phd_thesis_final.pdf">Final thesis PDF</a></span>
+      <a class="button" href="phd_thesis_final.pdf">Final thesis PDF</a>
+      <a class="button" href="https://doi.org/10.13140/RG.2.2.10992.90880" target="_blank" rel="noopener noreferrer">DOI / ResearchGate</a>
       <a class="button" href="/publications/">Publications</a>
       <a class="button" href="/">Author homepage</a>
     </div>
-    <p class="small" id="pdf-status">Full-text PDF not yet available on this page.</p>
-    <script>
-      fetch('phd_thesis_final.pdf', {method:'HEAD',cache:'no-cache'}).then(function(response){
-        if(response.ok && /application\/pdf/i.test(response.headers.get('content-type') || '')){
-          document.getElementById('pdf-link').hidden=false;
-          document.getElementById('pdf-status').hidden=true;
-        }
-      }).catch(function(){});
-    </script>
+    <p class="small"><strong>DOI:</strong> <a href="https://doi.org/10.13140/RG.2.2.10992.90880" target="_blank" rel="noopener noreferrer">10.13140/RG.2.2.10992.90880</a> · PDF: 284 pages (10.9 MB)</p>
   </section>
   <section class="card">
     <h2>Overview</h2>
@@ -118,7 +128,7 @@
   </section>
   <section class="card">
     <h2>Citation</h2>
-    <div class="citation">CARVALHO, Lucas Orbolato. A reinforcement learning approach for air traffic flow and capacity management under uncertainty. 2026. 283 f. Thesis (Doctor of Science in Aeronautical Infrastructure Engineering) – Instituto Tecnológico de Aeronáutica, São José dos Campos, 2026.</div>
+    <div class="citation">CARVALHO, Lucas Orbolato. A reinforcement learning approach for air traffic flow and capacity management under uncertainty. 2026. 283 f. Thesis (Doctor of Science in Aeronautical Infrastructure Engineering) – Instituto Tecnológico de Aeronáutica, São José dos Campos, 2026. DOI: <a href="https://doi.org/10.13140/RG.2.2.10992.90880" target="_blank" rel="noopener noreferrer">10.13140/RG.2.2.10992.90880</a>.</div>
   </section>
   <section class="card">
     <h2>BibTeX</h2>
@@ -128,6 +138,7 @@
   school  = {Instituto Tecnológico de Aeronáutica},
   address = {São José dos Campos, Brazil},
   year    = {2026},
+  doi     = {10.13140/RG.2.2.10992.90880},
   url     = {https://orbolato.github.io/publications/phd-thesis-atfcm-reinforcement-learning/}
 }</div>
   </section>

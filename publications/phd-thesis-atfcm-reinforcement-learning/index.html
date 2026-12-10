@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="index,follow,max-snippet:-1">
+  <title>A reinforcement learning approach for air traffic flow and capacity management under uncertainty | Lucas Orbolato Carvalho</title>
+  <meta name="description" content="2026 PhD thesis at ITA on model-free reinforcement learning for air traffic flow and capacity management under uncertainty.">
+  <link rel="canonical" href="https://orbolato.github.io/publications/phd-thesis-atfcm-reinforcement-learning/">
+  <link rel="me" href="https://orcid.org/0000-0002-8402-5832">
+  <meta name="citation_title" content="A reinforcement learning approach for air traffic flow and capacity management under uncertainty">
+  <meta name="citation_author" content="Lucas Orbolato Carvalho">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_dissertation_institution" content="Instituto Tecnológico de Aeronáutica">
+  <meta name="DC.Title" content="A reinforcement learning approach for air traffic flow and capacity management under uncertainty">
+  <meta name="DC.Creator" content="Lucas Orbolato Carvalho">
+  <meta name="DC.Date" content="2026">
+  <meta name="DC.Publisher" content="Instituto Tecnológico de Aeronáutica">
+  <meta name="DC.Type" content="Text.Thesis">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "A reinforcement learning approach for air traffic flow and capacity management under uncertainty",
+  "datePublished": "2026",
+  "genre": "PhD thesis",
+  "educationalLevel": "Doctor of Science",
+  "author": {
+    "@type": "Person",
+    "name": "Lucas Orbolato Carvalho",
+    "url": "https://orbolato.github.io/",
+    "sameAs": [
+      "https://orcid.org/0000-0002-8402-5832"
+    ]
+  },
+  "contributor": {
+    "@type": "Person",
+    "name": "Mayara Condé Rocha Murça",
+    "description": "Advisor"
+  },
+  "publisher": {
+    "@type": "CollegeOrUniversity",
+    "name": "Instituto Tecnológico de Aeronáutica"
+  },
+  "about": [
+    "air traffic management",
+    "air traffic flow and capacity management",
+    "demand-capacity balancing",
+    "reinforcement learning",
+    "urban air mobility",
+    "strategic deconfliction"
+  ],
+  "description": "This thesis proposes a model-free reinforcement learning framework for demand-capacity balancing under uncertain demand and weather forecasts. It formulates four air traffic flow and capacity management (ATFCM) problems as Markov decision processes, with simulation-based evaluation of conventional air traffic at São Paulo/Guarulhos International Airport and urban air mobility in the São Paulo Metropolitan Region.",
+  "url": "https://orbolato.github.io/publications/phd-thesis-atfcm-reinforcement-learning/"
+}
+  </script>
+  <style>
+    :root{--b:#075985;--i:#14212b;--m:#5f6f7b;--l:#d7e4ea;--s:#eef7fa}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f8fbfc;color:var(--i);line-height:1.6}
+    a{color:var(--b)}
+    .wrap{width:min(900px,calc(100% - 32px));margin:auto}
+    .top{background:linear-gradient(135deg,#064d72,#0a7595);color:#fff;padding:42px 0}
+    .top h1{font-size:clamp(1.8rem,4vw,3rem);line-height:1.12;margin:.3rem 0 1rem}
+    .card{background:#fff;border:1px solid var(--l);border-radius:16px;padding:26px;margin:24px 0}
+    .meta,.small{color:var(--m)}
+    .links{display:flex;gap:10px;flex-wrap:wrap}
+    .button{display:inline-block;text-decoration:none;font-weight:700;border:1px solid #b9d5df;background:var(--s);padding:8px 12px;border-radius:9px}
+    .citation{white-space:pre-wrap;background:#f4f7f8;border:1px solid var(--l);border-radius:10px;padding:14px;overflow:auto;font-family:monospace;font-size:.86rem}
+    .related{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+    .related article{border:1px solid var(--l);border-radius:12px;padding:15px;background:#fbfdfe}
+    .related h3{font-size:1rem;margin:0 0 6px}
+    footer{padding:5px 0 38px;color:var(--m)}
+  </style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div>PhD thesis · Aeronautics Institute of Technology (ITA) · 2026</div>
+    <h1>A reinforcement learning approach for air traffic flow and capacity management under uncertainty</h1>
+    <div>Lucas Orbolato Carvalho · Advisor: Mayara Condé Rocha Murça</div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="card">
+    <h2>Thesis</h2>
+    <p class="meta"><strong>Doctor of Science in Aeronautical Infrastructure Engineering</strong>, field of Air Transport and Airports, Instituto Tecnológico de Aeronáutica (ITA), São José dos Campos, Brazil. Defended December 1, 2026.</p>
+    <div class="links">
+      <span id="pdf-link" hidden><a class="button" href="phd_thesis_final.pdf">Final thesis PDF</a></span>
+      <a class="button" href="/publications/">Publications</a>
+      <a class="button" href="/">Author homepage</a>
+    </div>
+    <p class="small" id="pdf-status">Full-text PDF not yet available on this page.</p>
+    <script>
+      fetch('phd_thesis_final.pdf', {method:'HEAD',cache:'no-cache'}).then(function(response){
+        if(response.ok && /application\/pdf/i.test(response.headers.get('content-type') || '')){
+          document.getElementById('pdf-link').hidden=false;
+          document.getElementById('pdf-status').hidden=true;
+        }
+      }).catch(function(){});
+    </script>
+  </section>
+  <section class="card">
+    <h2>Overview</h2>
+    <p>This thesis proposes a model-free reinforcement learning framework for demand-capacity balancing under uncertain demand and weather forecasts. It formulates four air traffic flow and capacity management (ATFCM) problems as Markov decision processes, with simulation-based evaluation of conventional air traffic at São Paulo/Guarulhos International Airport and urban air mobility in the São Paulo Metropolitan Region.</p>
+    <p>Four research problems are investigated: joint runway configuration and arrival-departure capacity allocation; tactical demand-capacity balancing with incremental miles-in-trail restrictions; strategic ground-delay allocation accounting for downstream tactical capacity management; and strategic deconfliction of on-demand four-dimensional trajectories.</p>
+    <p>Deep Q-Network and Maskable Proximal Policy Optimization are evaluated alongside optimization and operational benchmarks. The findings demonstrate the benefits of stochastic forecast-based training and coordinated demand-capacity decisions, while identifying strategic deconfliction settings in which coordinated CP-SAT rescheduling outperforms the evaluated learning-based policies.</p>
+    <p class="small"><strong>Keywords:</strong> Air Traffic Management, Air Traffic Flow Management, Demand-Capacity Balancing, Reinforcement Learning, Urban Air Mobility, Strategic Deconfliction.</p>
+  </section>
+  <section class="card">
+    <h2>Related research</h2>
+    <div class="related">
+      <article><h3><a href="/publications/runway-capacity-reinforcement-learning/">Runway capacity management under uncertainty</a></h3><div class="small">Transportation Research Part A, 2025.</div></article>
+      <article><h3><a href="/publications/tactical-atfm-reinforcement-learning/">Tactical air traffic flow and capacity management</a></h3><div class="small">Transport Policy, 2026.</div></article>
+      <article><h3><a href="/Strategic-DCB-RL/">Strategic demand-capacity balancing</a></h3><div class="small">Digital Avionics Systems Conference, 2026.</div></article>
+      <article><h3><a href="/publications/uam-network-planning/">Urban air mobility network planning</a></h3><div class="small">Case Studies on Transport Policy, 2026.</div></article>
+    </div>
+  </section>
+  <section class="card">
+    <h2>Citation</h2>
+    <div class="citation">CARVALHO, Lucas Orbolato. A reinforcement learning approach for air traffic flow and capacity management under uncertainty. 2026. 283 f. Thesis (Doctor of Science in Aeronautical Infrastructure Engineering) – Instituto Tecnológico de Aeronáutica, São José dos Campos, 2026.</div>
+  </section>
+  <section class="card">
+    <h2>BibTeX</h2>
+    <div class="citation">@phdthesis{Carvalho2026ATFCM,
+  author  = {Carvalho, Lucas Orbolato},
+  title   = {A reinforcement learning approach for air traffic flow and capacity management under uncertainty},
+  school  = {Instituto Tecnológico de Aeronáutica},
+  address = {São José dos Campos, Brazil},
+  year    = {2026},
+  url     = {https://orbolato.github.io/publications/phd-thesis-atfcm-reinforcement-learning/}
+}</div>
+  </section>
+</main>
+<footer><div class="wrap">Lucas Orbolato Carvalho · <a href="/publications/">Publications</a></div></footer>
+</body>
+</html>

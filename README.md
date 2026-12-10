@@ -25,7 +25,7 @@ Civil-Aeronautical Engineer, PhD in Aeronautical Infrastructure Engineering from
 
 ## Doctoral thesis
 
-**A reinforcement learning approach for air traffic flow and capacity management under uncertainty.** PhD thesis, Aeronautics Institute of Technology (ITA), 2026.
+**A reinforcement learning approach for air traffic flow and capacity management under uncertainty.** PhD thesis, Aeronautics Institute of Technology (ITA), 2026. DOI: https://doi.org/10.13140/RG.2.2.10992.90880. [Thesis page](https://orbolato.github.io/publications/phd-thesis-atfcm-reinforcement-learning/) · [Final thesis PDF](https://orbolato.github.io/publications/phd-thesis-atfcm-reinforcement-learning/phd_thesis_final.pdf).
 
 ## Open-source software
 
